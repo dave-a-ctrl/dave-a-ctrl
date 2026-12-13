@@ -2,17 +2,28 @@
 
 **Technical Artist · Automotive CGI · Procedural tools**
 
+![Fictional copper coupe under strip lighting in a dark studio](media/coupe.png)
+
 I build tools for automotive visualization, from inspecting a mesh in Blender to checking whether a generative edit has moved a door handle. My work combines art direction, Unreal Engine and Python.
 
-![A controlled paint edit shown alongside pixel differences and edge alignment](comparison.png)
+[Watch the four technical studies · 24 seconds](media/reel.mp4)
 
 ## Selected work
 
-| Project | Question | Try it |
-|---|---|---|
-| [CGI Fidelity Inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) | How far did the edit move the panel? | Recover a known nine-pixel shift with OpenCV. |
-| [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | Why does the reflection break at the seam? | Compare two meshes with identical silhouettes. |
-| [Unreal Automotive Pipeline](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) | How do four tires sit on uneven ground? | Explore a placement study covering 72 poses. |
-| [ComfyUI CGI to Photo](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) | Can a lighting edit preserve product details? | Run a controlled image edit with Qwen. |
+| Render fidelity | Mesh inspection |
+|---|---|
+| [![A nine-pixel shift measured at 8.97 px, with a paint color change](media/study-1.png)](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) | [![Two joined faces compared with two faces split at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) |
+| Measure what changed in a generative edit. | Locate open edges on a vehicle centerline. |
 
-I use AI assistance for scripting and documentation. These examples use synthetic data so the experiments can be shared independently of production assets.
+| Vehicle placement | Generative editing |
+|---|---|
+| [![A two-centimeter chassis lift clears the road at all four tires](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) | [![Four selected steps in the 15-node Qwen edit graph](media/study-4.png)](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) |
+| Check tire clearance on an uneven road. | Trace an image edit through ComfyUI. |
+
+## A controlled test
+
+![Reference panel, changed paint and handle, amplified differences and edge alignment](comparison.png)
+
+A nine-pixel shift in a synthetic door panel came back as **8.97 pixels** in the [fidelity inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector). The lower panels show amplified differences and overlapping edges.
+
+The fictional coupe is an AI-generated illustration. I used AI assistance for scripting and documentation. The studies use synthetic examples independent of client assets.
