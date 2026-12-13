@@ -18,7 +18,11 @@ I build tools for automotive visualization, from inspecting a mesh in Blender to
 | Vehicle placement | Generative editing |
 |---|---|
 | [![A two-centimeter chassis lift clears the road at all four tires](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) | [![Four selected steps in the 15-node Qwen edit graph](media/study-4.png)](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) |
-| Check tire clearance on an uneven road. | Trace an image edit through ComfyUI. |
+| Check tire clearance on an uneven road. | Compare actual Qwen edits on an RTX 5090. |
+
+## [Creative agents | Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents)
+
+I used Codex and Claude to build a multi-agent workflow for design and publishing. The coordinator retries failed steps. I review designs before publication. The repository includes a local simulation of the handoff.
 
 ## A controlled test
 
