@@ -26,7 +26,7 @@ I use [CGI Fidelity Inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspe
 
 | [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [Unreal wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
 |---|---|
-| [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Corvette C7 on a banked road after wheel placement in Unreal Engine](https://raw.githubusercontent.com/dave-a-ctrl/Unreal-Automotive-Pipeline/main/media/corvette-after.jpg)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts) |
+| [![Corvette C7 in Blender 5.1 with the Vehicle Auditor panel](https://raw.githubusercontent.com/dave-a-ctrl/Blender-Vehicle-Auditor/main/media/corvette-audit.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Corvette C7 on a banked road after wheel placement in Unreal Engine](https://raw.githubusercontent.com/dave-a-ctrl/Unreal-Automotive-Pipeline/main/media/corvette-after.jpg)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts) |
 | Inspect a seam, select flagged vertices in Blender and export a JSON report. Tested on a 2.19-million-face Corvette mesh. | The Corvette’s right rear tire floated **16.6 mm** above the road. [Compare the two renders and all four wheel measurements](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts). |
 
 ## Generative editing and review
