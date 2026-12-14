@@ -22,19 +22,19 @@ I moved a synthetic door panel **9 pixels** and changed its color. [CGI Fidelity
 
 ![Panel before and after the edit, amplified pixel differences and overlaid edges](media/comparison.png)
 
-[Run six translation tests](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#translation-benchmark) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
+[See what changed on the Corvette](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#corvette-c7--difference-map) · [Run six translation tests](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#translation-benchmark) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
 
 ## Vehicle preparation and placement
 
 | [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [Unreal wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
 |---|---|
 | [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Corvette C7 on a banked road after wheel placement in Unreal Engine](https://raw.githubusercontent.com/dave-a-ctrl/Unreal-Automotive-Pipeline/main/media/corvette-after.jpg)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts) |
-| Open the Vehicle panel in Blender to check a hood for coincident vertices and open edges. | The Corvette’s right rear tire floated **16.6 mm** above the road. [Compare the two renders and all four wheel measurements](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts). |
+| Inspect a seam, select flagged vertices in Blender and export a JSON report. Tested on a 2.19-million-face Corvette mesh. | The Corvette’s right rear tire floated **16.6 mm** above the road. [Compare the two renders and all four wheel measurements](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts). |
 
 ## Generative editing and review
 
-- [ComfyUI · CGI to Photo](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) — Follow a 15-node Qwen image edit graph from input to export. The offline check verifies the connections.
-- [Creative agents · Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents) — Read [how independent reviewers caught a scale issue](https://github.com/dave-a-ctrl/Creative-Agents/blob/main/render-review.md), then try the local simulation of layout retries and human approval.
+- [ComfyUI · CGI to Photo (WIP)](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) — Follow a 15-node Qwen image edit graph from input to export. The offline check verifies the connections.
+- [Creative agents · Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents) — Explore [the four-agent publishing workflow](https://github.com/dave-a-ctrl/Creative-Agents#four-agents-and-one-shared-queue). Read [how independent reviewers caught a scale issue](https://github.com/dave-a-ctrl/Creative-Agents/blob/main/render-review.md), then try the local simulation of layout retries and human approval.
 
 ## How I work
 
