@@ -28,8 +28,8 @@ I moved a synthetic door panel **9 pixels** and changed its color. [CGI Fidelity
 
 | [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [Unreal wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
 |---|---|
-| [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Four tire clearances after lifting the chassis](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
-| Open the Vehicle panel in Blender to check a hood for coincident vertices and open edges. | A road test revealed penetration at 263 of 288 wheel contacts. The Unreal Engine 5.8 demo traces all four wheels on a 9° incline. |
+| [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Corvette C7 on a banked road after wheel placement in Unreal Engine](https://raw.githubusercontent.com/dave-a-ctrl/Unreal-Automotive-Pipeline/main/media/corvette-after.jpg)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts) |
+| Open the Vehicle panel in Blender to check a hood for coincident vertices and open edges. | The Corvette’s right rear tire floated **16.6 mm** above the road. [Compare the two renders and all four wheel measurements](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline#four-tire-contacts). |
 
 ## Generative editing and review
 
