@@ -4,7 +4,7 @@
 
 I build tools for artists preparing vehicles, placing them on roads and checking generative edits. I use small, repeatable tests to make visual problems easier to diagnose.
 
-[ArtStation portfolio](https://valentin_gaulin.artstation.com/) · [LinkedIn](https://www.linkedin.com/in/valentingaulin/) · [Four animated tool demos · 24 s MP4](media/reel.mp4)
+[ArtStation portfolio](https://valentin_gaulin.artstation.com/) · [LinkedIn](https://www.linkedin.com/in/valentingaulin/)
 
 [![Alpine A110 in sunflower yellow, rear three-quarter view](media/alpine-a110.webp)](https://valentin_gaulin.artstation.com/projects/Z05wD8)
 
