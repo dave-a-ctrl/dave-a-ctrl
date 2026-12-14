@@ -1,33 +1,45 @@
 # Valentin Gaulin
 
-**Technical Artist · Automotive CGI · Procedural tools**
+**Technical Artist · Automotive visualization · Unreal Engine & Python**
 
-![Fictional copper coupe under strip lighting in a dark studio](media/coupe.png)
+I build tools for artists preparing vehicles, placing them on roads and checking generative edits. I use small, repeatable tests to make visual problems easier to diagnose.
 
-I build tools for automotive visualization, from inspecting a mesh in Blender to checking whether a generative edit has moved a door handle. My work combines art direction, Unreal Engine and Python.
+[ArtStation portfolio](https://valentin_gaulin.artstation.com/) · [LinkedIn](https://www.linkedin.com/in/valentingaulin/) · [Watch four studies in 24 seconds](media/reel.mp4)
 
-[Watch the four technical studies · 24 seconds](media/reel.mp4)
+![AI-generated illustration of a fictional copper coupe in a dark studio](media/coupe.png)
 
-## Selected work
+*Fictional coupe generated with ImageGen for the lighting study.*
 
-| Render fidelity | Mesh inspection |
+## Automotive work
+
+[Alpine A110 · Jaune tournesol](https://valentin_gaulin.artstation.com/projects/Z05wD8) · [Bentley Batur · Sand Stone Grey](https://valentin_gaulin.artstation.com/projects/yAkEEO) · [Maserati Quattroporte · Cinematic](https://valentin_gaulin.artstation.com/projects/1NVvwq)
+
+## How much did the edit move?
+
+[![A nine-pixel test shift recovered at 8.97 pixels](media/study-1.png)](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector)
+
+I moved a synthetic door panel **9 pixels** and changed its color. [CGI Fidelity Inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) measured **8.97 pixels**. The overlay below helps me tell a displaced seam from a change in reflections.
+
+![Panel before and after the edit, amplified pixel differences and overlaid edges](media/comparison.png)
+
+[Run the calibration](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#reproduce-the-experiment) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
+
+## Vehicle preparation and placement
+
+| [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [Unreal wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
 |---|---|
-| [![A nine-pixel shift measured at 8.97 px, with a paint color change](media/study-1.png)](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) | [![Two joined faces compared with two faces split at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) |
-| Measure what changed in a generative edit. | Locate open edges on a vehicle centerline. |
+| [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Four tire clearances after lifting the chassis](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
+| Two panels look identical. A mesh audit finds two open seam edges on one of them. | A road test revealed penetration at 263 of 288 wheel contacts. The Python demo isolates the height calculation using synthetic inputs. |
 
-| Vehicle placement | Generative editing |
-|---|---|
-| [![A two-centimeter chassis lift clears the road at all four tires](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) | [![Four selected steps in the 15-node Qwen edit graph](media/study-4.png)](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) |
-| Check tire clearance on an uneven road. | Trace an image edit through ComfyUI. |
+## Generative editing and review
 
-## [Creative agents | Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents)
+- [ComfyUI · CGI to Photo](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) — Follow a 15-node Qwen image edit graph from input to export. The offline check verifies the connections.
+- [Creative agents · Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents) — See how the coordinator retries a layout and waits for my approval. This local simulation uses deterministic agents.
 
-I used Codex and Claude to build a multi-agent workflow for design and publishing. The coordinator retries failed steps. I review designs before publication. The repository includes a local simulation of the handoff.
+## How I work
 
-## A controlled test
+I define the visual problem, choose what to measure and review the result. I use Codex and Claude to help with implementation, debugging and documentation. These studies use synthetic examples to keep production assets private.
 
-![Reference panel, changed paint and handle, amplified differences and edge alignment](comparison.png)
+## Usage rights
 
-A nine-pixel shift in a synthetic door panel came back as **8.97 pixels** in the [fidelity inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector). The lower panels show amplified differences and overlapping edges.
-
-The fictional coupe is an AI-generated illustration. I used AI assistance for scripting and documentation. The studies use synthetic examples independent of client assets.
+[Portfolio terms](LICENSE.md) · Code licenses are documented in each project.
