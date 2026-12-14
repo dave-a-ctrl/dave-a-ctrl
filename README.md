@@ -4,15 +4,15 @@
 
 I build tools for artists preparing vehicles, placing them on roads and checking generative edits. I use small, repeatable tests to make visual problems easier to diagnose.
 
-[ArtStation portfolio](https://valentin_gaulin.artstation.com/) · [LinkedIn](https://www.linkedin.com/in/valentingaulin/) · [Watch four studies in 24 seconds](media/reel.mp4)
+[ArtStation portfolio](https://valentin_gaulin.artstation.com/) · [LinkedIn](https://www.linkedin.com/in/valentingaulin/) · [Four animated tool demos · 24 s MP4](media/reel.mp4)
 
-![AI-generated illustration of a fictional copper coupe in a dark studio](media/coupe.png)
+[![Alpine A110 in sunflower yellow, rear three-quarter view](media/alpine-a110.webp)](https://valentin_gaulin.artstation.com/projects/Z05wD8)
 
-*Fictional coupe generated with ImageGen for the lighting study.*
+*[Alpine A110 · Jaune tournesol](https://valentin_gaulin.artstation.com/projects/Z05wD8) · Rendered in Autodesk VRED and edited in Photoshop by Valentin Gaulin.*
 
 ## Automotive work
 
-[Alpine A110 · Jaune tournesol](https://valentin_gaulin.artstation.com/projects/Z05wD8) · [Bentley Batur · Sand Stone Grey](https://valentin_gaulin.artstation.com/projects/yAkEEO) · [Maserati Quattroporte · Cinematic](https://valentin_gaulin.artstation.com/projects/1NVvwq)
+[Bentley Batur · Sand Stone Grey](https://valentin_gaulin.artstation.com/projects/yAkEEO) · [Maserati Quattroporte · Cinematic](https://valentin_gaulin.artstation.com/projects/1NVvwq)
 
 ## How much did the edit move?
 
@@ -22,19 +22,19 @@ I moved a synthetic door panel **9 pixels** and changed its color. [CGI Fidelity
 
 ![Panel before and after the edit, amplified pixel differences and overlaid edges](media/comparison.png)
 
-[Run the calibration](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#reproduce-the-experiment) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
+[Run six translation tests](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#translation-benchmark) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
 
 ## Vehicle preparation and placement
 
 | [Blender Vehicle Auditor](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [Unreal wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
 |---|---|
 | [![Joined and split meshes compared at the centerline](media/study-2.png)](https://github.com/dave-a-ctrl/Blender-Vehicle-Auditor) | [![Four tire clearances after lifting the chassis](media/study-3.png)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline) |
-| Two panels look identical. A mesh audit finds two open seam edges on one of them. | A road test revealed penetration at 263 of 288 wheel contacts. The Python demo isolates the height calculation using synthetic inputs. |
+| Open the Vehicle panel in Blender to check a hood for coincident vertices and open edges. | A road test revealed penetration at 263 of 288 wheel contacts. The Unreal Engine 5.8 demo traces all four wheels on a 9° incline. |
 
 ## Generative editing and review
 
 - [ComfyUI · CGI to Photo](https://github.com/dave-a-ctrl/ComfyUI-CGI-to-Photo) — Follow a 15-node Qwen image edit graph from input to export. The offline check verifies the connections.
-- [Creative agents · Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents) — See how the coordinator retries a layout and waits for my approval. This local simulation uses deterministic agents.
+- [Creative agents · Review and recovery](https://github.com/dave-a-ctrl/Creative-Agents) — Read [how independent reviewers caught a scale issue](https://github.com/dave-a-ctrl/Creative-Agents/blob/main/render-review.md), then try the local simulation of layout retries and human approval.
 
 ## How I work
 
