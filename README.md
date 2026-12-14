@@ -14,15 +14,13 @@ I build tools for artists preparing vehicles, placing them on roads and checking
 
 [Bentley Batur · Sand Stone Grey](https://valentin_gaulin.artstation.com/projects/yAkEEO) · [Maserati Quattroporte · Cinematic](https://valentin_gaulin.artstation.com/projects/1NVvwq)
 
-## How much did the edit move?
+## Did the AI edit preserve the car?
 
-[![A nine-pixel test shift recovered at 8.97 pixels](media/study-1.png)](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector)
+[![Front rim before and after an AI lighting edit](https://raw.githubusercontent.com/dave-a-ctrl/CGI-Fidelity-Inspector/main/media/rim-review.png)](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#review-an-ai-edit)
 
-I moved a synthetic door panel **9 pixels** and changed its color. [CGI Fidelity Inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) measured **8.97 pixels**. The overlay below helps me tell a displaced seam from a change in reflections.
+I use [CGI Fidelity Inspector](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector) to check the rims, headlamp and grille after a lighting edit. The side-by-side report helps me inspect changes to the spokes and separate them from reflections. This example uses a fictional coupe.
 
-![Panel before and after the edit, amplified pixel differences and overlaid edges](media/comparison.png)
-
-[See what changed on the Corvette](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#corvette-c7--difference-map) · [Run six translation tests](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#translation-benchmark) · [Inspect the lighting study](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#lighting-study--copper-coupe)
+[Run the detail review](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#review-an-ai-edit) · [Check the calibration](https://github.com/dave-a-ctrl/CGI-Fidelity-Inspector#translation-benchmark)
 
 ## Vehicle preparation and placement
 
